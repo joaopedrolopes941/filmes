@@ -16,11 +16,11 @@ Content-Type: application/json
 
 ###
 
-PUT http://localhost:3000/filmes
+PUT http://localhost:3000/filmes/4
 Content-Type: application/json
 
 {
-    "titulo":"pikachu",
+"titulo":"charmander",
     "genero":"ação",
     "ano_lancamento": 2023,
     "diretor": "ash"
@@ -28,4 +28,4 @@ Content-Type: application/json
 
 ###
 
-Delete http://localhost:3000/filmes
+Delete http://localhost:3000/filmes/3
