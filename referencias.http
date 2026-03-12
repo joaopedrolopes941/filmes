@@ -1,0 +1,31 @@
+###
+
+Get http://localhost:3000/filmes
+
+###
+
+POST http://localhost:3000/filmes
+Content-Type: application/json
+
+{
+    "titulo":"pikachu",
+    "genero":"ação",
+    "ano_lancamento": 2023,
+    "diretor": "ash"
+}
+
+###
+
+PUT http://localhost:3000/filmes
+Content-Type: application/json
+
+{
+    "titulo":"pikachu",
+    "genero":"ação",
+    "ano_lancamento": 2023,
+    "diretor": "ash"
+}
+
+###
+
+Delete http://localhost:3000/filmes
